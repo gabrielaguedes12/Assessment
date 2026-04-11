@@ -12,7 +12,6 @@ public class AppTest {
 
     String BASE_URL = "http://localhost:7000";
 
-    // 1. Teste /hello
     @Test
     void testHello() throws Exception {
         URL url = new URL(BASE_URL + "/hello");
@@ -28,10 +27,9 @@ public class AppTest {
         String response = in.readLine();
 
         assertEquals(200, status);
-        assertEquals("Hello, Javalin!", response);
+        assertEquals("Hello, Javinhaaa!", response);
     }
 
-    // 2. Teste POST /usuarios
     @Test
     void testCriarUsuario() throws Exception {
         URL url = new URL(BASE_URL + "/usuarios");
@@ -51,7 +49,6 @@ public class AppTest {
         assertEquals(201, status);
     }
 
-    // 3. Teste GET por email
     @Test
     void testBuscarUsuario() throws Exception {
         URL url = new URL(BASE_URL + "/usuarios/teste@email.com");
@@ -64,7 +61,6 @@ public class AppTest {
         assertEquals(200, status);
     }
 
-    // 4. Teste GET lista
     @Test
     void testListarUsuarios() throws Exception {
         URL url = new URL(BASE_URL + "/usuarios");

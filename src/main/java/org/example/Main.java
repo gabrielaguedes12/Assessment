@@ -14,7 +14,7 @@ public class Main {
         Javalin app = Javalin.create().start(7000);
 
         app.get("/hello", ctx -> {
-            ctx.result("Hello, Javalin!");
+            ctx.result("Hello, Javinhaaa!");
         });
 
         app.get("/status", ctx -> {
@@ -45,7 +45,7 @@ public class Main {
 
             usuarios.add(usuario);
 
-            ctx.status(201); // Created
+            ctx.status(201);
         });
 
         app.get("/usuarios", ctx -> {
@@ -68,7 +68,7 @@ public class Main {
             if (encontrado != null) {
                 ctx.json(encontrado);
             } else {
-                ctx.status(404); // Not Found
+                ctx.status(404);
             }
         });
     }
